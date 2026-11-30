@@ -17,7 +17,6 @@ const productChips: readonly {
   { name: "Viya", slug: "viya", icon: "plane" },
   { name: "ACSFI", slug: "acsfi", icon: "news" },
   { name: "AQD", slug: "aqd", icon: "shirt" },
-  { name: "Balay", slug: "balay", icon: "home" },
 ];
 
 const filterLabels: readonly { tag: ProjectTag; label: string }[] = [
@@ -54,8 +53,8 @@ export function SelectedWork() {
         <h2 id="work-title">Products I designed and built.</h2>
         <div className="section-lede">
           <p>
-            Seven products. Six I designed and built end to end; QSM was
-            co-built for a client. Source is public where available.
+            Six products. Five I designed and built end to end; QSM was co-built
+            for a client. Source is public where available.
           </p>
           <p className="chip-row">
             {productChips.map((product) => (

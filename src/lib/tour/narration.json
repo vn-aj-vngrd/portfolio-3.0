@@ -45,22 +45,22 @@
       ]
     },
     "work-intro": {
-      "file": "/tour/work-intro.00d65cef.m4a",
-      "hash": "00d65cef",
-      "seconds": 5.9,
-      "bytes": 48848,
+      "file": "/tour/work-intro.7521297c.m4a",
+      "hash": "7521297c",
+      "seconds": 5.8,
+      "bytes": 48426,
       "lines": [
-        "First, the work: seven products, six of them built end to end.",
+        "First, the work: six products, five of them built end to end.",
         "Source is public where available."
       ],
       "cues": [
         {
           "start": 0,
-          "end": 3.79
+          "end": 3.69
         },
         {
-          "start": 4.07,
-          "end": 5.9
+          "start": 3.97,
+          "end": 5.8
         }
       ]
     },
@@ -181,26 +181,6 @@
         {
           "start": 5.09,
           "end": 7.8
-        }
-      ]
-    },
-    "work-balay": {
-      "file": "/tour/work-balay.cb8d9e19.m4a",
-      "hash": "cb8d9e19",
-      "seconds": 7.9,
-      "bytes": 65952,
-      "lines": [
-        "Last, Balay is a two-storey house you can walk through in the browser, drawn live in three.js.",
-        "It has a narrated tour, too."
-      ],
-      "cues": [
-        {
-          "start": 0,
-          "end": 5.99
-        },
-        {
-          "start": 6.27,
-          "end": 7.9
         }
       ]
     },
