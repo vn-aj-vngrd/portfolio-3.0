@@ -41,7 +41,7 @@ The product is Portfolio 3.0 and represents Van AJ Vanguardia. Its voice is calm
 ## Evidence on Hand
 
 - Typed profile, experience, project, credential, stack, and design-system content under `src/content/`.
-- Public case studies and product links for Relay, Roleway, Viya, ACSFI, Balay (a closed-source 3D home-design experiment), and AQD (a source-available on-device iPhone closet app).
+- Public case studies and product links for Relay, Roleway, Viya, ACSFI, and AQD (a source-available on-device iPhone closet app).
 - QSM, an anonymised case study of private client work (an offline-first safety management system co-built with one other engineer, in production). Its figures are read from the private repository, and its screenshots show a local instance with invented demo records.
 - Public repository and contribution evidence presented through the GitHub surfaces.
 - A downloadable résumé (page, Markdown, and PDF), a hiring brief that links each claim to its proof, and confirmed education and certification records.

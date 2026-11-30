@@ -2153,7 +2153,6 @@ html[data-tour] .project-list > .project-feature {
 .project-roleway .project-media,
 .project-acsfi .project-media,
 .project-qsm .project-media,
-.project-balay .project-media,
 .project-aqd .project-media {
   min-height: 32rem;
   isolation: isolate;
@@ -2225,22 +2224,6 @@ html[data-tour] .project-list > .project-feature {
       90deg,
       transparent 0 6rem,
       rgba(83, 72, 145, 0.055) 6rem calc(6rem + 1px)
-    );
-}
-.project-balay .project-media {
-  background: #efe8de;
-}
-.project-balay .project-media::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    linear-gradient(120deg, rgba(160, 108, 58, 0.12), transparent 48%),
-    repeating-linear-gradient(
-      0deg,
-      transparent 0 4.5rem,
-      rgba(160, 108, 58, 0.07) 4.5rem calc(4.5rem + 1px)
     );
 }
 .project-aqd .project-media {
@@ -7540,7 +7523,6 @@ html[data-tour] .project-list > .project-feature {
   .project-roleway .project-media,
   .project-acsfi .project-media,
   .project-qsm .project-media,
-  .project-balay .project-media,
   .project-aqd .project-media,
   .project-viya .project-media {
     min-height: 22rem;

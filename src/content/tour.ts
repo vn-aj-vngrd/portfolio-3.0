@@ -79,13 +79,13 @@ export const tourChapters: readonly TourChapter[] = [
         id: "work-intro",
         stop: "work",
         lines: [
-          "First, the work: seven products, six of them built end to end.",
+          "First, the work: six products, five of them built end to end.",
           "Source is public where available.",
         ],
         evidence: [
           {
             file: "src/components/sections/SelectedWork.tsx",
-            text: "Seven products. Six I designed and built end to end",
+            text: "Six products. Five I designed and built end to end",
           },
         ],
       },
@@ -203,25 +203,6 @@ export const tourChapters: readonly TourChapter[] = [
             file: "src/content/projects.ts",
             text: "no account, no backend, no cloud AI",
           },
-        ],
-      },
-      {
-        id: "work-balay",
-        stop: "project-balay",
-        lines: [
-          "Last, Balay is a two-storey house you can walk through in the browser, drawn live in three.js.",
-          "It has a narrated tour, too.",
-        ],
-        evidence: [
-          {
-            file: "src/content/projects.ts",
-            text: "a two-storey tropical-modern house you can walk through in the browser",
-          },
-          {
-            file: "src/content/projects.ts",
-            text: "Balay is one typed layout drawn live in three.js",
-          },
-          { file: "src/content/projects.ts", text: "Take a narrated tour" },
         ],
       },
     ],
@@ -438,7 +419,6 @@ export const tourPronunciations: Readonly<Record<string, string>> = {
   AQD: "A. Q. D.",
   QSM: "Q. S. M.",
   Viya: "Vee-ya",
-  Balay: "Bah-lie",
   "three.js": "three J S",
   "Node.js": "Node J S",
   "ASP.NET": "A S P dot net",
