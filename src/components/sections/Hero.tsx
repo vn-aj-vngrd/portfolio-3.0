@@ -25,8 +25,8 @@ export function Hero() {
         <Image
           src="/images/profile.jpg"
           alt=""
-          width={1000}
-          height={1000}
+          width={1254}
+          height={1254}
           priority
           sizes="(max-width: 700px) 72vw, 360px"
         />
