@@ -419,7 +419,6 @@ export const tourPronunciations: Readonly<Record<string, string>> = {
   AQD: "A. Q. D.",
   QSM: "Q. S. M.",
   Viya: "Vee-ya",
-  "three.js": "three J S",
   "Node.js": "Node J S",
   "ASP.NET": "A S P dot net",
   "3+": "three-plus",
