@@ -53,6 +53,7 @@ export const resume = {
     },
   ],
   professional: [
+    experienceEntry("Casper Studios"),
     experienceEntry("Full Scale Teams PH"),
     experienceEntry("NextDevs Software Development Services"),
   ],
