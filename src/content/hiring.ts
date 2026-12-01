@@ -31,10 +31,20 @@ const currentRole = experience.find(
 const skill = (label: string) =>
   resume.skills.find((item) => item.label === label)?.detail ?? "";
 
-const fullTimeStart = currentRole?.period.split(" – ")[0] ?? "";
+// Full-time roles: every professional role after NextDevs, oldest last.
+const fullTimeRoles = experience.filter(
+  (item) =>
+    item.kind === "Professional" &&
+    item.company !== "NextDevs Software Development Services"
+);
+const fullTimeStart = fullTimeRoles.at(-1)?.period.split(" – ")[0] ?? "";
+const fullTimeCompanies = fullTimeRoles
+  .map((item) => item.company)
+  .reverse()
+  .join(" and ");
 
 // Dated, so a reader can redo the arithmetic instead of trusting the number.
-const experienceLine = `${profile.experienceYears} years of professional experience: client delivery since ${careerStart} (NextDevs, founded while at university) and full-time at ${currentRole?.company ?? ""} since ${fullTimeStart}. Internships from ${firstInternship} are not counted.`;
+const experienceLine = `${profile.experienceYears} years of professional experience: client delivery since ${careerStart} (NextDevs, founded while at university) and full-time since ${fullTimeStart} at ${fullTimeCompanies}. Internships from ${firstInternship} are not counted.`;
 
 export const hiring = {
   path: "/hire",

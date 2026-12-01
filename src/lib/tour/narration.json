@@ -265,22 +265,22 @@
       ]
     },
     "career-now": {
-      "file": "/tour/career-now.5ba83141.m4a",
-      "hash": "5ba83141",
-      "seconds": 10.7,
-      "bytes": 89678,
+      "file": "/tour/career-now.3f204388.m4a",
+      "hash": "3f204388",
+      "seconds": 13.9,
+      "bytes": 116234,
       "lines": [
-        "Today he’s a full-stack developer at Full Scale.",
-        "He delivers customer-facing features, AI capabilities, accessibility, and cloud modernization for client products."
+        "Today he’s an AI product engineer at Casper Studios, building Claude into how client businesses work.",
+        "Before that, he was a full-stack developer at Full Scale, shipping features and AI capabilities for client products."
       ],
       "cues": [
         {
           "start": 0,
-          "end": 2.79
+          "end": 6.45
         },
         {
-          "start": 3.07,
-          "end": 10.7
+          "start": 6.73,
+          "end": 13.9
         }
       ]
     },

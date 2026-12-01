@@ -291,12 +291,20 @@ export const tourChapters: readonly TourChapter[] = [
     stops: [
       {
         id: "career-now",
-        stop: "experience-full-scale-teams-ph",
+        stop: "experience-casper-studios",
         lines: [
-          "Today he’s a full-stack developer at Full Scale.",
-          "He delivers customer-facing features, AI capabilities, accessibility, and cloud modernization for client products.",
+          "Today he’s an AI product engineer at Casper Studios, building Claude into how client businesses work.",
+          "Before that, he was a full-stack developer at Full Scale, shipping features and AI capabilities for client products.",
         ],
         evidence: [
+          {
+            file: "src/content/experience.ts",
+            text: 'company: "Casper Studios"',
+          },
+          {
+            file: "src/content/experience.ts",
+            text: "building Claude into the way client businesses work",
+          },
           {
             file: "src/content/experience.ts",
             text: 'company: "Full Scale Teams PH"',
@@ -304,10 +312,6 @@ export const tourChapters: readonly TourChapter[] = [
           {
             file: "src/content/experience.ts",
             text: "Customer-facing features, AI capabilities, accessibility, and cloud modernization.",
-          },
-          {
-            file: "src/content/experience.ts",
-            text: "Full-stack delivery for client products",
           },
         ],
       },
@@ -423,4 +427,5 @@ export const tourPronunciations: Readonly<Record<string, string>> = {
   "ASP.NET": "A S P dot net",
   "3+": "three-plus",
   NextDevs: "Next Devs",
+  MCP: "M. C. P.",
 };

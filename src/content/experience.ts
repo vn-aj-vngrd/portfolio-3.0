@@ -18,7 +18,7 @@ export const experienceIntro: readonly RichPart[] = [
 const fullScaleGroups = [
   {
     client: "Lytho",
-    label: "Current client · React, C# / ASP.NET Core, SQL Server, AWS",
+    label: "Client · React, C# / ASP.NET Core, SQL Server, AWS",
     bullets: [
       "Delivered customer-facing React and ASP.NET Core features, shipped as epics, that let teams manage content, customize data, and coordinate approvals.",
       "Built AI Reviewer and AI Insights, and contributed to AI Skills and AI Teammates, giving customers agent-assisted content review and insights.",
@@ -49,7 +49,7 @@ const fullScaleGroups = [
 const fullScaleHomeGroups = [
   {
     client: "Lytho",
-    label: "Current client · React, C# / ASP.NET Core, SQL Server, AWS",
+    label: "Client · React, C# / ASP.NET Core, SQL Server, AWS",
     bullets: [
       "Delivered customer-facing feature epics across React and ASP.NET Core services: content management, data customization, and approval workflows.",
       "Built AI Reviewer and AI Insights, and contributed to AI Skills and AI Teammates, giving customers agent-assisted content review and insights.",
@@ -79,13 +79,44 @@ const fullScaleHomeGroups = [
 
 export const experience = [
   {
-    company: "Full Scale Teams PH",
-    role: "Full-Stack Developer",
-    period: "Jul 2024 – Present",
+    company: "Casper Studios",
+    role: "AI Product Engineer",
+    period: "Nov 2026 – Present",
     kind: "Professional",
     current: true,
     summary:
-      "Built a Claude Code software factory that takes Jira tickets to reviewed, proven pull requests, which I check and merge. Full-stack delivery for client products through Full Scale’s offshore teams, in sprint-based Agile with trunk-based development.",
+      "AI product engineering at an AI transformation consultancy and Claude Partner Network member, building Claude into the way client businesses work.",
+    highlights: [
+      {
+        action: "Claude in the client’s workflow.",
+        detail:
+          "Build on Claude with agent skills, MCP connectors, and company context, so teams get AI inside the tools they already use instead of a separate app.",
+      },
+      {
+        action: "From discovery to delivery.",
+        detail:
+          "Join engagements at discovery and work in a small engineering pod from use case to shipped system.",
+      },
+    ],
+    resumeBullets: [
+      "Build Claude into client operations with agent skills, MCP connectors, and company context, working in a small engineering pod from discovery to delivery.",
+    ],
+    stack: [
+      "Claude Code",
+      "Claude API",
+      "MCP",
+      "Agent Skills",
+      "TypeScript",
+      "Python",
+    ],
+  },
+  {
+    company: "Full Scale Teams PH",
+    role: "Full-Stack Developer",
+    period: "Jul 2024 – Nov 2026",
+    kind: "Professional",
+    summary:
+      "Built a Claude Code software factory that took Jira tickets to reviewed, proven pull requests, which I checked and merged. Full-stack delivery for client products through Full Scale’s offshore teams, in sprint-based Agile with trunk-based development.",
     highlights: [
       {
         action: "Lytho.",
