@@ -19,6 +19,18 @@ export const certifications: readonly Certification[] = [
     kind: "Degree · Graduated 2024",
   },
   {
+    title: "Claude Code in Action",
+    issuer: "Anthropic Education",
+    kind: "AI engineering · Dec 2026",
+    href: "https://verify.skilljar.com/c/zsqs8tr6e76d",
+  },
+  {
+    title: "Introduction to agent skills",
+    issuer: "Anthropic Education",
+    kind: "AI engineering · Nov 2026",
+    href: "https://verify.skilljar.com/c/mcqmozfmjhjo",
+  },
+  {
     title: "Full Scale Internship - Certificate of Completion",
     issuer: "Full Scale",
     kind: "Internship · 489 hours · Jan 2024",
