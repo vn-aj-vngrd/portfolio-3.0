@@ -75,6 +75,6 @@ export const certifications: readonly Certification[] = [
   {
     title: "Getting Grounded on Analytics",
     issuer: "Development Academy of the Philippines",
-    kind: "Analytics",
+    kind: "Analytics · Oct 2021",
   },
 ] as const;
