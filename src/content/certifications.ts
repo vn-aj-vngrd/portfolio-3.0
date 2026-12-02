@@ -39,37 +39,37 @@ export const certifications: readonly Certification[] = [
   {
     title: "GDSC San Carlos - Certificate of Membership",
     issuer: "GDSC San Carlos",
-    kind: "Community",
+    kind: "Community · 2022–2023",
     href: "/certificates/gdsc-san-carlos.pdf",
   },
   {
     title: "Software Testing in a Nutshell",
     issuer: "University of San Carlos",
-    kind: "Quality engineering",
+    kind: "Quality engineering · Mar 2023",
     href: "/certificates/software-testing-in-a-nutshell.jpg",
   },
   {
     title: "Startup Summit 2022",
     issuer: "BYTE: Building Young Tech Entrepreneurs",
-    kind: "Entrepreneurship",
+    kind: "Entrepreneurship · 2022",
     href: "/certificates/startup-summit.jpg",
   },
   {
     title: "Sumo-mBot Robotics",
     issuer: "DEVCON Kids Code Camp, Cebu Chapter",
-    kind: "Robotics",
+    kind: "Robotics · Mar 2023",
     href: "/certificates/sumo-mBot-robotics.jpg",
   },
   {
     title: "MYT Internship - Certificate of Completion",
     issuer: "MYT SoftDev Solutions Inc.",
-    kind: "Internship",
+    kind: "Internship · Dec 2022",
     href: "/certificates/myt-certificate-of-completion.jpg",
   },
   {
     title: "MYT Internship - Outstanding Intern Award",
     issuer: "MYT SoftDev Solutions Inc.",
-    kind: "Award",
+    kind: "Award · Dec 2022",
     href: "/certificates/myt-outstanding-intern-award.jpg",
   },
   {
