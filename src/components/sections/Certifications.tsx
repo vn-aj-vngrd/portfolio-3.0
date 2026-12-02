@@ -71,7 +71,9 @@ export function Certifications() {
         <ol className="credential-list" data-reveal="list">
           {credentials.map((credential, index) => (
             <li key={credential.title}>
-              <span className="credential-number">0{index + 1}</span>
+              <span className="credential-number">
+                {String(index + 1).padStart(2, "0")}
+              </span>
               <div>
                 <p>{credential.kind}</p>
                 <h3>{credential.title}</h3>
