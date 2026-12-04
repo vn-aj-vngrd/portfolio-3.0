@@ -19,16 +19,28 @@ export const certifications: readonly Certification[] = [
     kind: "Degree · Graduated 2024",
   },
   {
+    title: "Building with the Claude API",
+    issuer: "Anthropic Education",
+    kind: "AI engineering · Dec 2026",
+    href: "https://academy.claude.com/verify/c18d4577b48bf114347622592ec6f890",
+  },
+  {
+    title: "Introduction to Model Context Protocol",
+    issuer: "Anthropic Education",
+    kind: "AI engineering · Dec 2026",
+    href: "https://academy.claude.com/verify/92488f1b29fefe0aabbcae1517deaa94",
+  },
+  {
     title: "Claude Code in Action",
     issuer: "Anthropic Education",
     kind: "AI engineering · Dec 2026",
-    href: "https://verify.skilljar.com/c/zsqs8tr6e76d",
+    href: "https://academy.claude.com/verify/d91ac776496d32bc1f3ab11f0ae5f66c",
   },
   {
     title: "Introduction to agent skills",
     issuer: "Anthropic Education",
     kind: "AI engineering · Nov 2026",
-    href: "https://verify.skilljar.com/c/mcqmozfmjhjo",
+    href: "https://academy.claude.com/verify/44124d5a0d2d07f0c79b41a82290fe99",
   },
   {
     title: "Full Scale Internship - Certificate of Completion",
