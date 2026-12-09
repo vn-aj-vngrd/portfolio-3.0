@@ -81,7 +81,7 @@ export const experience = [
   {
     company: "Casper Studios",
     role: "AI Product Engineer",
-    period: "Nov 2026 – Present",
+    period: "Dec 2026 – Present",
     kind: "Professional",
     current: true,
     summary:
@@ -113,7 +113,7 @@ export const experience = [
   {
     company: "Full Scale Teams PH",
     role: "Full-Stack Developer",
-    period: "Jul 2024 – Nov 2026",
+    period: "Jul 2024 – Dec 2026",
     kind: "Professional",
     summary:
       "Built a Claude Code software factory that took Jira tickets to reviewed, proven pull requests, which I checked and merged. Full-stack delivery for client products through Full Scale’s offshore teams, in sprint-based Agile with trunk-based development.",
