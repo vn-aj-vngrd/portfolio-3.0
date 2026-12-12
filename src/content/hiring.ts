@@ -54,8 +54,8 @@ export const hiring = {
   title: "The short version, with proof.",
   introduction:
     "What I am looking for, what I have shipped, and where to check each claim. Every line here links to a case study, a public repository, or a live product.",
-  // One line under the headline: the held title, place, and what I am open to.
-  status: `${currentRole?.role ?? ""} at ${currentRole?.company ?? ""} · ${profile.location} (UTC+8) · Open to remote AI Engineer and Software Engineer roles`,
+  // One line under the headline: the held title and place.
+  status: `${currentRole?.role ?? ""} at ${currentRole?.company ?? ""} · ${profile.location} (UTC+8)`,
   roles: ["AI Engineer", "AI Product Engineer", "Full-stack Software Engineer"],
   facts: [
     {
