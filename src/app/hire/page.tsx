@@ -16,7 +16,7 @@ export const revalidate = 86400;
 export const metadata = createPageMetadata({
   title: "Hiring Brief: AI Engineer and Software Engineer",
   description:
-    "Hiring brief for Van AJ Vanguardia, an AI engineer and full-stack software engineer in Cebu, Philippines: target roles, experience, and each claim linked to the case study, repository, or live product that proves it.",
+    "Hiring brief for Van AJ Vanguardia, an AI engineer and full-stack software engineer in Cebu, Philippines: current role, experience, and each claim linked to the case study, repository, or live product that proves it.",
   path: hiring.path,
 });
 metadata.alternates = {

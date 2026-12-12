@@ -75,10 +75,6 @@ export function personSchema() {
           recognizedBy: { "@type": "CollegeOrUniversity", name: item.issuer },
         })),
     ],
-    seeks: {
-      "@type": "Demand",
-      name: "AI Engineer, AI Product Engineer, or full-stack Software Engineer role",
-    },
     subjectOf: { "@id": `${SITE_URL}/hire#profile-page` },
     sameAs: [profile.github, profile.linkedin],
     knowsAbout: [

@@ -319,7 +319,7 @@ export function llmsIndex() {
     "## Full text",
     "",
     bullets([
-      `[Hiring brief](${absoluteUrl("/hire.md")}): target roles, facts, and each claim linked to its proof`,
+      `[Hiring brief](${absoluteUrl("/hire.md")}): current role, facts, and each claim linked to its proof`,
       `[Full profile](${absoluteUrl("/llms-full.txt")}): every case study, role, and skill on this site as one Markdown file`,
       `[Résumé](${absoluteUrl("/resume.md")}): the résumé as Markdown`,
       `[Résumé PDF](${absoluteUrl(RESUME_PDF_PATH)}): the résumé as a file`,
