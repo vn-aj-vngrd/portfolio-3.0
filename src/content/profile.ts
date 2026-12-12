@@ -1,5 +1,6 @@
 import { aiWorkflow } from "@/content/ai-workflow";
 import { experienceYears } from "@/content/career";
+import { featuredCertification } from "@/content/certifications";
 import type { RichPart } from "@/types/content";
 
 // Plain-text twins of these paragraphs feed metadata; keep both in step.
@@ -8,6 +9,12 @@ const years = experienceYears();
 const intro: readonly (readonly RichPart[])[] = [
   [
     "I’m a ",
+    {
+      chip: "Claude Certified Architect",
+      icon: "award",
+      href: featuredCertification.href,
+    },
+    " and ",
     { chip: "product-driven engineer", icon: "code" },
     " in ",
     { chip: "Cebu", icon: "pin" },
@@ -35,7 +42,7 @@ const intro: readonly (readonly RichPart[])[] = [
 export const profile = {
   name: "Van AJ Vanguardia",
   title: "AI Product Engineer / Software Engineer.",
-  statement: `I’m a product-driven engineer in Cebu with ${years} years taking products from requirements to production across web, mobile apps, and backend.`,
+  statement: `I’m a Claude Certified Architect and product-driven engineer in Cebu with ${years} years taking products from requirements to production across web, mobile apps, and backend.`,
   experienceYears: years,
   intro,
   introduction: `I am based in Cebu, Philippines. ${aiWorkflow.profileSummary}`,

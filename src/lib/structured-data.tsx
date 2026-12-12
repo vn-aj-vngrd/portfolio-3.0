@@ -1,5 +1,8 @@
 // schema.org nodes shared by the homepage, résumé, AI page, and case studies.
-import { certifications } from "@/content/certifications";
+import {
+  certifications,
+  featuredCertification,
+} from "@/content/certifications";
 import { experience } from "@/content/experience";
 import { profile } from "@/content/profile";
 import { resume } from "@/content/resume";
@@ -52,14 +55,26 @@ export function personSchema() {
           },
         }
       : {}),
-    hasCredential: certifications
-      .filter((item) => item.kind.startsWith("Degree"))
-      .map((item) => ({
+    hasCredential: [
+      {
         "@type": "EducationalOccupationalCredential",
-        name: item.title,
-        credentialCategory: "degree",
-        recognizedBy: { "@type": "CollegeOrUniversity", name: item.issuer },
-      })),
+        name: featuredCertification.title,
+        credentialCategory: "certification",
+        url: featuredCertification.href,
+        recognizedBy: {
+          "@type": "Organization",
+          name: featuredCertification.issuer,
+        },
+      },
+      ...certifications
+        .filter((item) => item.kind.startsWith("Degree"))
+        .map((item) => ({
+          "@type": "EducationalOccupationalCredential",
+          name: item.title,
+          credentialCategory: "degree",
+          recognizedBy: { "@type": "CollegeOrUniversity", name: item.issuer },
+        })),
+    ],
     seeks: {
       "@type": "Demand",
       name: "AI Engineer, AI Product Engineer, or full-stack Software Engineer role",

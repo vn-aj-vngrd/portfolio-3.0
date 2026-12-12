@@ -305,22 +305,27 @@
       ]
     },
     "credentials": {
-      "file": "/tour/credentials.6ce46f5d.m4a",
-      "hash": "6ce46f5d",
-      "seconds": 8.6,
-      "bytes": 70481,
+      "file": "/tour/credentials.73596921.m4a",
+      "hash": "73596921",
+      "seconds": 12.8,
+      "bytes": 106323,
       "lines": [
+        "He is a Claude Certified Architect, certified by Anthropic.",
         "He studied Information Technology at the University of San Carlos.",
         "He was a Hackfest finalist and earned an Outstanding Intern Award."
       ],
       "cues": [
         {
           "start": 0,
-          "end": 4.5
+          "end": 3.96
         },
         {
-          "start": 4.79,
-          "end": 8.6
+          "start": 4.24,
+          "end": 8.72
+        },
+        {
+          "start": 9.01,
+          "end": 12.8
         }
       ]
     },

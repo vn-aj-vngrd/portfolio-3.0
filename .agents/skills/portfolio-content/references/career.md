@@ -34,11 +34,11 @@ Never type "3+ years". `experienceYears()` counts whole years from `CAREER_START
 
 ## Résumé PDF
 
-After changing `resume.ts`, `experience.ts`, or `profile.ts`: run `yarn dev`, then `yarn resume:pdf`, and commit `public/Van-AJ-Vanguardia-Resume.pdf` with `src/lib/resume-pdf.json`. The content test fails until this is done.
+After changing `resume.ts`, `experience.ts`, `profile.ts`, or `certifications.ts`: run `yarn dev`, then `yarn resume:pdf`, and commit `public/Van-AJ-Vanguardia-Resume.pdf` with `src/lib/resume-pdf.json`. The content test fails until this is done.
 
 ## Certifications (`certifications.ts`)
 
-`title`, `issuer`, `kind`, optional `href` and `featured` (one featured item). Files live in `public/certificates/` and the `href` matches the file name. Degree dates stay consistent with `profile.education` and the experience periods.
+`title`, `issuer`, `kind`, optional `href`, `badge`, and `featured` (exactly one featured item, with an `href` that verifies it). The featured item is exported as `featuredCertification` and read by the homepage intro, résumé, hiring brief, and JSON-LD; the intro chip, `profile.statement`, résumé `summary`, Credentials intro, and tour also name it by hand. Files live in `public/certificates/` and the `href` matches the file name. Degree dates stay consistent with `profile.education` and the experience periods.
 
 ## Pages to view
 

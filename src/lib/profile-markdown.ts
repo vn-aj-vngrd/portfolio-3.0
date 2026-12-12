@@ -288,7 +288,9 @@ export function resumeMarkdown() {
 
   lines.push(
     "",
-    "## Education",
+    "## Education & Certifications",
+    "",
+    `[${resume.certification.title}](${resume.certification.href}), ${resume.certification.issuer}, ${resume.certification.kind.split(" · ")[1]}`,
     "",
     profile.education,
     "",

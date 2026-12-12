@@ -1,4 +1,5 @@
 import { experienceYears } from "@/content/career";
+import { featuredCertification } from "@/content/certifications";
 import { experience } from "@/content/experience";
 import { projectCatalog } from "@/content/projects";
 import type { Experience } from "@/types/content";
@@ -16,7 +17,7 @@ function experienceEntry(company: string, bullets?: readonly string[]) {
 
 export const resume = {
   title: "AI Product Engineer / Software Engineer",
-  summary: `AI Product Engineer / Software Engineer in Cebu, Philippines with ${experienceYears()} years taking customer-facing products from requirements to production across web, mobile, and backend. Builds AI features and agents, such as tool-calling assistants with approval-gated actions and on-device models, and runs Claude Code through two software factories, for personal and client work, that turn tickets into reviewed, verified pull requests. Core stack: React, C# / ASP.NET Core, SQL Server, AWS, and TypeScript; helped a client product pass a third-party WCAG 2.2 AA audit.`,
+  summary: `AI Product Engineer / Software Engineer and Claude Certified Architect in Cebu, Philippines with ${experienceYears()} years taking customer-facing products from requirements to production across web, mobile, and backend. Builds AI features and agents, such as tool-calling assistants with approval-gated actions and on-device models, and runs Claude Code through two software factories, for personal and client work, that turn tickets into reviewed, verified pull requests. Core stack: React, C# / ASP.NET Core, SQL Server, AWS, and TypeScript; helped a client product pass a third-party WCAG 2.2 AA audit.`,
   skills: [
     {
       label: "Frontend & mobile",
@@ -62,6 +63,7 @@ export const resume = {
     experienceEntry("MYT SoftDev Solutions Inc."),
     experienceEntry("Astro Shipping Management Inc."),
   ],
+  certification: featuredCertification,
   capstone: experienceEntry("University of San Carlos"),
 } as const;
 

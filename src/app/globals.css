@@ -2825,25 +2825,9 @@ html[data-tour] .project-list > .project-feature {
   background: var(--ink);
   color: var(--canvas);
 }
-.credential-mark {
-  width: 7.5rem;
-  height: 7.5rem;
-  display: grid;
-  align-content: center;
-  padding: 1rem;
-  border: 1px solid color-mix(in srgb, var(--canvas) 35%, transparent);
-  font-family: var(--font-geist-mono), monospace;
-}
-.credential-mark span {
-  color: var(--signal);
-  font-size: 2.7rem;
-  line-height: 0.9;
-  letter-spacing: -0.08em;
-}
-.credential-mark small {
-  margin-top: 0.5rem;
-  color: color-mix(in srgb, var(--canvas) 65%, transparent);
-  font-size: 0.62rem;
+.credential-badge {
+  width: 11rem;
+  height: auto;
 }
 .featured-credential p,
 .featured-credential h3 {
@@ -2873,37 +2857,17 @@ html[data-tour] .project-list > .project-feature {
     500 0.7rem/1.35 var(--font-geist-mono),
     monospace;
 }
-.credential-brand svg {
-  width: 2.4rem;
-  height: 1.2rem;
-  flex: none;
-}
-.credential-bar {
-  position: absolute;
-  inset: auto 0 0 0;
-  display: flex;
-  height: 0.35rem;
-}
-.credential-bar i {
-  flex: 1;
-}
-.credential-bar i:nth-child(1) {
-  background: #4285f4;
-}
-.credential-bar i:nth-child(2) {
-  background: #ea4335;
-}
-.credential-bar i:nth-child(3) {
-  background: #fbbc04;
-}
-.credential-bar i:nth-child(4) {
-  background: #34a853;
-}
-.featured-credential > .credential-body > span {
-  display: block;
+.featured-credential .credential-body a {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
   margin-top: 0.8rem;
-  color: color-mix(in srgb, var(--canvas) 65%, transparent);
-  font-size: 0.8rem;
+  font:
+    500 0.72rem/1.4 var(--font-geist-mono),
+    monospace;
+}
+.featured-credential .credential-body a:hover {
+  color: var(--signal);
 }
 .credential-list {
   margin: 0;

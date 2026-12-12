@@ -18,6 +18,7 @@ const sources = [
   "src/content/resume.ts",
   "src/content/experience.ts",
   "src/content/profile.ts",
+  "src/content/certifications.ts",
 ];
 
 export function resumeSourceHash() {

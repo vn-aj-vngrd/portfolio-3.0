@@ -190,7 +190,12 @@ export default function ResumePage() {
         </section>
 
         <section className="resume-education">
-          <h2>Education</h2>
+          <h2>Education &amp; Certifications</h2>
+          <p>
+            <a href={resume.certification.href}>{resume.certification.title}</a>
+            , {resume.certification.issuer},{" "}
+            {resume.certification.kind.split(" · ")[1]}
+          </p>
           <p>{profile.education}</p>
           <div className="resume-entry resume-entry-compact">
             <div>
