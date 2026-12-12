@@ -4,14 +4,18 @@ type Certification = {
   kind: string;
   featured?: boolean;
   href?: string;
+  /** Official badge art in public/certificates, shown on the featured card. */
+  badge?: string;
 };
 
 export const certifications: readonly Certification[] = [
   {
-    title: "Hackfest 2024: Fusion Finalist",
-    issuer: "Google Developer Student Club",
-    kind: "Recognition",
+    title: "Claude Certified Architect – Foundations",
+    issuer: "Anthropic",
+    kind: "Certification · Dec 2026",
     featured: true,
+    href: "https://www.credly.com/badges/3f2a52e3-d3b5-43e7-85af-65a5af2dc94b",
+    badge: "/certificates/claude-certified-architect-foundations.png",
   },
   {
     title: "Bachelor of Science in Information Technology",
@@ -41,6 +45,11 @@ export const certifications: readonly Certification[] = [
     issuer: "Anthropic Education",
     kind: "AI engineering · Nov 2026",
     href: "https://academy.claude.com/verify/44124d5a0d2d07f0c79b41a82290fe99",
+  },
+  {
+    title: "Hackfest 2024: Fusion Finalist",
+    issuer: "Google Developer Student Club",
+    kind: "Recognition · 2024",
   },
   {
     title: "Full Scale Internship - Certificate of Completion",
@@ -90,3 +99,9 @@ export const certifications: readonly Certification[] = [
     kind: "Analytics · Oct 2021",
   },
 ] as const;
+
+const featured = certifications.find((item) => item.featured);
+if (!featured?.href) throw new Error("Missing featured certification");
+
+/** The headline certification: intro, résumé, hiring brief, and JSON-LD read it. */
+export const featuredCertification = { ...featured, href: featured.href };

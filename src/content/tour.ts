@@ -47,7 +47,7 @@ export const tourChapters: readonly TourChapter[] = [
           { file: "src/content/profile.ts", text: 'name: "Van AJ Vanguardia"' },
           {
             file: "src/content/profile.ts",
-            text: "I’m a product-driven engineer in Cebu",
+            text: "product-driven engineer in Cebu",
           },
         ],
       },
@@ -343,6 +343,7 @@ export const tourChapters: readonly TourChapter[] = [
         id: "credentials",
         stop: "credentials",
         lines: [
+          "He is a Claude Certified Architect, certified by Anthropic.",
           "He studied Information Technology at the University of San Carlos.",
           "He was a Hackfest finalist and earned an Outstanding Intern Award.",
         ],
@@ -350,6 +351,10 @@ export const tourChapters: readonly TourChapter[] = [
           {
             file: "src/content/profile.ts",
             text: "BS Information Technology, University of San Carlos",
+          },
+          {
+            file: "src/content/certifications.ts",
+            text: "Claude Certified Architect – Foundations",
           },
           {
             file: "src/content/certifications.ts",

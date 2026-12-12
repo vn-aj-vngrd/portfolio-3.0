@@ -1,6 +1,7 @@
 // The hiring brief: what a first screen needs, each claim tied to a page that proves it.
 // Every fact repeats another content module. Unknowns are stated as unpublished, never guessed.
 import { CAREER_START } from "@/content/career";
+import { featuredCertification } from "@/content/certifications";
 import { experience } from "@/content/experience";
 import { profile } from "@/content/profile";
 import { resume } from "@/content/resume";
@@ -76,6 +77,10 @@ export const hiring = {
     { label: "Role type", value: "Individual contributor." },
     { label: "Language", value: "English." },
     { label: "Availability", value: `${profile.availability}.` },
+    {
+      label: "Certification",
+      value: `${featuredCertification.title}, ${featuredCertification.issuer}.`,
+    },
     { label: "Education", value: `${profile.education}.` },
     { label: "Contact", value: profile.email },
     {
@@ -98,6 +103,12 @@ export const hiring = {
           href: "https://github.com/vn-aj-vngrd/roleway",
         },
       ],
+    },
+    {
+      claim: "I am certified by Anthropic as a Claude architect.",
+      detail:
+        "Claude Certified Architect – Foundations covers designing and building production applications with Claude Code, the Claude Agent SDK, the Claude API, and MCP.",
+      proof: [{ label: "Credly badge", href: featuredCertification.href }],
     },
     {
       claim: "My agents propose; a person approves before anything is saved.",

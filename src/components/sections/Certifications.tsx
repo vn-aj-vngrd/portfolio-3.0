@@ -1,8 +1,13 @@
+import Image from "next/image";
+
+import { ToolMark } from "@/components/ai/ToolMark";
 import { Chip } from "@/components/ui/Chip";
-import { certifications } from "@/content/certifications";
+import {
+  certifications,
+  featuredCertification as featured,
+} from "@/content/certifications";
 
 export function Certifications() {
-  const featured = certifications.find((item) => item.featured);
   const credentials = certifications.filter((item) => !item.featured);
 
   return (
@@ -17,56 +22,45 @@ export function Certifications() {
           <span>04</span>
           <span>Credentials</span>
         </div>
-        <h2 id="certifications-title">
-          Education, awards, and technical training.
-        </h2>
+        <h2 id="certifications-title">Certification, education, and awards.</h2>
         <p>
-          BS Information Technology, University of San Carlos, 2024, with{" "}
+          <Chip icon="check">Claude Certified Architect</Chip> by Anthropic. BS
+          Information Technology, University of San Carlos, 2024, with{" "}
           <Chip icon="award">Hackfest finalist</Chip>,{" "}
           <Chip icon="grad">internship awards</Chip>, and{" "}
-          <Chip icon="check">technical training</Chip>.
+          <Chip icon="code">technical training</Chip>.
         </p>
       </div>
 
       <div className="credentials-layout">
-        {featured ? (
-          <article className="featured-credential" data-reveal>
-            <div className="credential-brand">
-              <svg
-                viewBox="0 0 64 32"
-                aria-hidden="true"
-                fill="none"
-                strokeWidth="6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M19 6 5 16" stroke="#4285f4" />
-                <path d="M5 16l14 10" stroke="#34a853" />
-                <path d="M45 6l14 10" stroke="#ea4335" />
-                <path d="M59 16 45 26" stroke="#fbbc04" />
-              </svg>
-              <span>Google Developer Student Club</span>
-            </div>
-            <div className="credential-mark" aria-hidden="true">
-              <span>HF</span>
-              <small>2024</small>
-            </div>
-            <div className="credential-body">
-              <p>{featured.kind}</p>
-              <h3>{featured.title}</h3>
-              <span>{featured.issuer}</span>
-            </div>
-            <span className="credential-bar" aria-hidden="true">
-              {[0, 1, 2, 3].map((index) => (
-                <i
-                  data-fill
-                  key={index}
-                  style={{ "--i": index } as React.CSSProperties}
-                />
-              ))}
-            </span>
-          </article>
-        ) : null}
+        <article className="featured-credential" data-reveal>
+          <div className="credential-brand">
+            <ToolMark tool="claudeCode" size="sm" />
+            <span>{featured.issuer}</span>
+          </div>
+          {featured.badge ? (
+            <Image
+              className="credential-badge"
+              src={featured.badge}
+              alt=""
+              width={604}
+              height={604}
+              sizes="176px"
+            />
+          ) : null}
+          <div className="credential-body">
+            <p>{featured.kind}</p>
+            <h3>{featured.title}</h3>
+            <a
+              href={featured.href}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`Verify ${featured.title} on Credly`}
+            >
+              Verify on Credly ↗
+            </a>
+          </div>
+        </article>
 
         <ol className="credential-list" data-reveal="list">
           {credentials.map((credential, index) => (
