@@ -53,16 +53,10 @@ export const hiring = {
   kicker: "For recruiters, hiring managers, and their AI agents",
   title: "The short version, with proof.",
   introduction:
-    "What I am looking for, what I have shipped, and where to check each claim. Every line here links to a case study, a public repository, or a live product.",
-  // One line under the headline: the held title, place, and what I am open to.
-  status: `${currentRole?.role ?? ""} at ${currentRole?.company ?? ""} · ${profile.location} (UTC+8) · Open to remote AI Engineer and Software Engineer roles`,
-  roles: ["AI Engineer", "AI Product Engineer", "Full-stack Software Engineer"],
+    "What I do, what I have shipped, and where to check each claim. Every line here links to a case study, a public repository, or a live product.",
+  // One line under the headline: the held title and place.
+  status: `${currentRole?.role ?? ""} at ${currentRole?.company ?? ""} · ${profile.location} (UTC+8)`,
   facts: [
-    {
-      label: "Roles",
-      value:
-        "AI Engineer, AI Product Engineer, or full-stack Software Engineer, across web, mobile, and backend.",
-    },
     { label: "Experience", value: experienceLine },
     ...(currentRole
       ? [
@@ -73,21 +67,13 @@ export const hiring = {
         ]
       : []),
     { label: "Location", value: `${profile.location}. Time zone UTC+8.` },
-    { label: "Work arrangement", value: "Remote." },
-    { label: "Role type", value: "Individual contributor." },
     { label: "Language", value: "English." },
-    { label: "Availability", value: `${profile.availability}.` },
     {
       label: "Certification",
       value: `${featuredCertification.title}, ${featuredCertification.issuer}.`,
     },
     { label: "Education", value: `${profile.education}.` },
     { label: "Contact", value: profile.email },
-    {
-      label: "Not published",
-      value:
-        "Notice period, work authorization, and compensation. Ask by email and I will answer directly.",
-    },
   ],
   claims: [
     {
@@ -210,11 +196,14 @@ export const hiring = {
     },
   ],
   faq: [
-    {
-      question: "What roles is Van AJ Vanguardia open to?",
-      answer:
-        "AI Engineer, AI Product Engineer, and full-stack Software Engineer roles across web, mobile, and backend.",
-    },
+    ...(currentRole
+      ? [
+          {
+            question: "What does Van AJ Vanguardia do now?",
+            answer: `He is ${/^[AEIOU]/u.test(currentRole.role) ? "an" : "a"} ${currentRole.role} at ${currentRole.company} (${currentRole.period}).`,
+          },
+        ]
+      : []),
     {
       question: "How many years of experience does he have?",
       answer: experienceLine,

@@ -400,7 +400,7 @@ export const tourChapters: readonly TourChapter[] = [
         id: "contact",
         stop: "contact",
         lines: [
-          "He’s open to AI product engineering and software engineering roles.",
+          "He works in AI product engineering and software engineering.",
           "Email is the best way to reach him, and every case study is one click away.",
           "Thanks for taking the tour.",
         ],

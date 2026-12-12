@@ -47,7 +47,6 @@ export const profile = {
   intro,
   introduction: `I am based in Cebu, Philippines. ${aiWorkflow.profileSummary}`,
   location: "Cebu, Philippines",
-  availability: "Open to opportunities",
   email: "vanajvanguardia@gmail.com",
   github: "https://github.com/vn-aj-vngrd",
   linkedin: "https://www.linkedin.com/in/van-aj-vanguardia-a0654a223/",

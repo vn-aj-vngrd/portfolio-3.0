@@ -18,7 +18,7 @@ Compiles from other modules; it holds only selection and compact wording.
 
 ## Profile and intro (`profile.ts`)
 
-`name`, `title`, `statement`, `introduction`, `location`, `availability`, `email`, `github`, `linkedin`, `philosophy`, `education`.
+`name`, `title`, `statement`, `introduction`, `location`, `email`, `github`, `linkedin`, `philosophy`, `education`.
 
 - Read by: Hero (`title`, `statement`, `introduction`), About (`philosophy`, `location`, `education`), Contact (`email`, links), the résumé page, and the Person JSON-LD in `src/app/page.tsx`.
 - `introduction` includes `aiWorkflow.profileSummary`; change AI wording in `ai-workflow.ts`.
@@ -30,7 +30,7 @@ Never type "3+ years". `experienceYears()` counts whole years from `CAREER_START
 
 ## Hiring brief (`hiring.ts`)
 
-`/hire` and `/hire.md`: `facts`, `claims` (each with `proof` links to a case study, public repository, or live product), and `faq` (also emitted as FAQPage JSON-LD). Every line repeats a fact from another module. A fact Van has not confirmed (notice period, work authorization, compensation) stays under "Not published". A new claim needs at least one proof link that resolves.
+`/hire` and `/hire.md`: `facts`, `claims` (each with `proof` links to a case study, public repository, or live product), and `faq` (also emitted as FAQPage JSON-LD). Every line repeats a fact from another module. Van is not looking for work (Dec 2026), so no surface says "open to" roles, availability, or target roles; add them back only when Van asks. A fact Van has not confirmed (notice period, work authorization, compensation) stays unwritten. A new claim needs at least one proof link that resolves.
 
 ## Résumé PDF
 

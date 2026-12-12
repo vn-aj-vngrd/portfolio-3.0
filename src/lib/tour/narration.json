@@ -350,27 +350,27 @@
       ]
     },
     "contact": {
-      "file": "/tour/contact.220ab4aa.m4a",
-      "hash": "220ab4aa",
-      "seconds": 11.1,
-      "bytes": 93151,
+      "file": "/tour/contact.d86324ec.m4a",
+      "hash": "d86324ec",
+      "seconds": 10.5,
+      "bytes": 87292,
       "lines": [
-        "He’s open to AI product engineering and software engineering roles.",
+        "He works in AI product engineering and software engineering.",
         "Email is the best way to reach him, and every case study is one click away.",
         "Thanks for taking the tour."
       ],
       "cues": [
         {
           "start": 0,
-          "end": 4.41
+          "end": 3.8
         },
         {
-          "start": 4.69,
-          "end": 9.35
+          "start": 4.08,
+          "end": 8.74
         },
         {
-          "start": 9.63,
-          "end": 11.1
+          "start": 9.03,
+          "end": 10.5
         }
       ]
     }
